@@ -4,10 +4,9 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭─────────────────────────────────────────────────────────────────────────────╮
-│ Some programming languages manage to absorb change, but withstand progress. │
-│         -- Epigrams in Programming, ACM SIGPLAN Sept. 1982                  │
-╰─────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────╮
+│ Thrashing is just virtual crashing. │
+╰─────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
