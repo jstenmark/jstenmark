@@ -4,9 +4,11 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭────────────────────────────────────────────────────────────────────╮
-│ CCI Power 6/40: one board, a megabyte of cache, and an attitude... │
-╰────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────────────────────────╮
+│ Documentation is like sex: when it is good, it is very, very good; and │
+│ when it is bad, it is better than nothing.                             │
+│         -- Dick Brandon                                                │
+╰────────────────────────────────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
