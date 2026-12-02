@@ -5,9 +5,8 @@
 #### :cookie: Fortune cookie of the day
 ```smalltalk
 ╭────────────────────────────────────────────────────────────────────────╮
-│ Documentation is like sex: when it is good, it is very, very good; and │
-│ when it is bad, it is better than nothing.                             │
-│         -- Dick Brandon                                                │
+│ Established technology tends to persist in the face of new technology. │
+│         -- G. Blaauw, one of the designers of System 360               │
 ╰────────────────────────────────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
