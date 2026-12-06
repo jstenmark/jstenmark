@@ -4,9 +4,11 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭──────────────────────────────╮
-│ Hackers of the world, unite! │
-╰──────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────────╮
+│ Real programmers disdain structured programming.  Structured programming is │
+│ for compulsive neurotics who were prematurely toilet- trained.  They wear   │
+│ neckties and carefully line up pencils on otherwise clear desks.            │
+╰─────────────────────────────────────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
