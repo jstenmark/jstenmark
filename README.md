@@ -4,9 +4,12 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭─────────────────────────────────────────────────────────╮
-│ As a computer, I find your faith in technology amusing. │
-╰─────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────────────────────────╮
+│ Hug me now, you mad, impetuous fool!!                                  │
+│     Oh wait...                                                         │
+│         I'm a computer, and you're a person.  It would never work out. │
+│             Never mind.                                                │
+╰────────────────────────────────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
