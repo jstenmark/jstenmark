@@ -4,11 +4,11 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭─────────────────────────────────────────────────────────────────────────────╮
-│ A person who is more than casually interested in computers should be well   │
-│ schooled in machine language, since it is a fundamental part of a computer. │
-│         -- Donald Knuth                                                     │
-╰─────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────────────────────────╮
+│ Documentation is like sex: when it is good, it is very, very good; and │
+│ when it is bad, it is better than nothing.                             │
+│         -- Dick Brandon                                                │
+╰────────────────────────────────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
