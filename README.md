@@ -4,11 +4,11 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭────────────────────────────────────────────────────────────────────────╮
-│ Documentation is like sex: when it is good, it is very, very good; and │
-│ when it is bad, it is better than nothing.                             │
-│         -- Dick Brandon                                                │
-╰────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────────────────╮
+│ The IBM 2250 is impressive ...                                 │
+│ if you compare it with a system selling for a tenth its price. │
+│         -- D. Cohen                                            │
+╰────────────────────────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
