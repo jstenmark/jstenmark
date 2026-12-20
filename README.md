@@ -4,11 +4,11 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭────────────────────────────────────────────────────────────────╮
-│ The IBM 2250 is impressive ...                                 │
-│ if you compare it with a system selling for a tenth its price. │
-│         -- D. Cohen                                            │
-╰────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────────────────────────────────────────────╮
+│ Real computer scientists don't write code.  They occasionally tinker with │
+│ `programming systems', but those are so high level that they hardly count │
+│ (and rarely count accurately; precision is for applications).             │
+╰───────────────────────────────────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
