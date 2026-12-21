@@ -4,11 +4,13 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭───────────────────────────────────────────────────────────────────────────╮
-│ Real computer scientists don't write code.  They occasionally tinker with │
-│ `programming systems', but those are so high level that they hardly count │
-│ (and rarely count accurately; precision is for applications).             │
-╰───────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────────────────────────╮
+│ "Our attitude with TCP/IP is, `Hey, we'll do it, but don't make a big   │
+│ system, because we can't fix it if it breaks -- nobody can.'"           │
+│ "TCP/IP is OK if you've got a little informal club, and it doesn't make │
+│ any difference if it takes a while to fix it."                          │
+│         -- Ken Olson, in Digital News, 1988                             │
+╰─────────────────────────────────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
