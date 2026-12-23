@@ -4,11 +4,10 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭────────────────────────────────────────────────────────────────────────╮
-│ C makes it easy for you to shoot yourself in the foot.  C++ makes that │
-│ harder, but when you do, it blows away your whole leg.                 │
-│         -- Bjarne Stroustrup                                           │
-╰────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────────────────────╮
+│ Any sufficiently advanced bug is indistinguishable from a feature. │
+│         -- Rich Kulawiec                                           │
+╰────────────────────────────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
