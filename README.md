@@ -4,10 +4,10 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭────────────────────────────────────────────────────────────────────╮
-│ Any sufficiently advanced bug is indistinguishable from a feature. │
-│         -- Rich Kulawiec                                           │
-╰────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────────────────────────────────────────╮
+│ The number of UNIX installations has grown to 10, with more expected. │
+│         -- The Unix Programmer's Manual, 2nd Edition, June 1972       │
+╰───────────────────────────────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
