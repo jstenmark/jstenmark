@@ -4,10 +4,9 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭───────────────────────────────────────────────────────────────────────╮
-│ The number of UNIX installations has grown to 10, with more expected. │
-│         -- The Unix Programmer's Manual, 2nd Edition, June 1972       │
-╰───────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────╮
+│ One person's error is another person's data. │
+╰──────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
