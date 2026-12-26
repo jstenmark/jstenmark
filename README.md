@@ -4,9 +4,12 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭──────────────────────────────────────────────╮
-│ One person's error is another person's data. │
-╰──────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────╮
+│ FORTRAN is a good example of a language which is easier to parse │
+│ using ad hoc techniques.                                         │
+│         -- D. Gries                                              │
+│         [What's good about it?  Ed.]                             │
+╰──────────────────────────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
