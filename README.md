@@ -4,14 +4,10 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭────────────────────────────────────────────────────────────╮
-│     ***                                                    │
-│   *******                                                  │
-│  *********                                                 │
-│  ****** Confucious say: "Is stuffy inside fortune cookie." │
-│   *******                                                  │
-│     ***                                                    │
-╰────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ You know, Callahan's is a peaceable bar, but if you ask that dog what his    │
+│ favorite formatter is, and he says "roff! roff!", well, I'll just have to... │
+╰──────────────────────────────────────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
