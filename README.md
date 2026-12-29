@@ -5,8 +5,11 @@
 #### :cookie: Fortune cookie of the day
 ```smalltalk
 ╭──────────────────────────────────────────────────────────────────────────────╮
-│ You know, Callahan's is a peaceable bar, but if you ask that dog what his    │
-│ favorite formatter is, and he says "roff! roff!", well, I'll just have to... │
+│ If the designers of X-window built cars, there would be no fewer than five   │
+│ steering wheels hidden about the cockpit, none of which followed the same    │
+│ principles -- but you'd be able to shift gears with your car stereo.  Useful │
+│ feature, that.                                                               │
+│         -- From the programming notebooks of a heretic, 1990.                │
 ╰──────────────────────────────────────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
