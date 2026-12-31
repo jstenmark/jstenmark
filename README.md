@@ -4,11 +4,10 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭───────────────────────────────────────────────────────────────────────────────╮
-│ The proof that IBM didn't invent the car is that it has a steering wheel      │
-│ and an accelerator instead of spurs and ropes, to be compatible with a horse. │
-│         -- Jac Goudsmit                                                       │
-╰───────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────╮
+│ Standards are crucial.  And the best thing about standards is: there are │
+│ so ____many to choose from!                                          │
+╰──────────────────────────────────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
