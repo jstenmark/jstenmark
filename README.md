@@ -4,11 +4,9 @@
 ---
 #### :cookie: Fortune cookie of the day
 ```smalltalk
-╭─────────────────────────────────────────────────────────────────────────╮
-│ The nice thing about Windows is - It does not just crash, it displays a │
-│ dialog box and lets you press 'OK' first.                               │
-│ (Arno Schaefer's .sig)                                                  │
-╰─────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────────────────╮
+│ Any given program, when running, is obsolete. │
+╰───────────────────────────────────────────────╯
 ```--. . , ; .--'''         │
 │              | |   |                   │
 │               .-=||  | |=-.            │
